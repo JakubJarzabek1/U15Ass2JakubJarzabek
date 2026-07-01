@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse VR - Games</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#8c8c8c;
+    color:#fff;
+    font-family:"Share Tech Mono", monospace;
+}
+
+header{
+    background:#000;
+    padding:14px 20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#41f0ff;
+    font-family:Montserrat,sans-serif;
+    font-weight:800;
+    font-size:28px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav li{
+    margin-left:10px;
+}
+
+nav a{
+    color:#41f0ff;
+    text-decoration:none;
+    padding:12px 18px;
+    display:block;
+}
+
+nav a.active,
+nav a:hover{
+    background:#56f1ff;
+    color:#000;
+}
+
+.container{
+    width:92%;
+    margin:35px auto;
+}
+
+h1{
+    color:#41f0ff;
+    font-size:54px;
+    font-family:Montserrat,sans-serif;
+    margin-bottom:12px;
+}
+
+.line{
+    height:3px;
+    background:#41f0ff;
+    margin-bottom:30px;
+}
+
+.subtitle{
+    color:#efefef;
+    margin-bottom:25px;
+}
+
+
+.games{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:18px;
+    max-width:1050px;
+}
+
+
+.card{
+    border:1px solid #41f0ff;
+    background:#000;
+}
+
+
+.banner{
+    height:130px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+    font-family:Montserrat,sans-serif;
+    color:rgba(90,255,255,.55);
+    font-weight:bold;
+}
+
+.blue{background:#3567c3;}
+.cyan{background:#3d94b8;}
+.orange{background:#e76512;}
+.gold{background:#db8318;}
+.green{background:#35a64b;}
+
+.title{
+    background:#59dfe9;
+    color:#000;
+    padding:10px 12px;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+
+
+.info{
+    padding:12px;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+}
+
+.label{
+    color:#8f8f8f;
+}
+
+.value{
+    font-weight:bold;
+}
+
+.desc{
+    margin-top:18px;
+    color:#d9d9d9;
+    line-height:1.5;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">PULSE VR</div>
+
+<ul>
+<li><a href="index.html">HOME</a></li>
+<li><a class="active" href="games.html">GAMES</a></li>
+<li><a href="booking.html">BOOK</a></li>
+<li><a href="pricing.html">PRICING</a></li>
+<li><a href="accessibility.html">ACCESSIBILITY</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>GAMES</h1>
+
+<div class="line"></div>
+
+<p class="subtitle">Top 5 titles available now</p>
+
+<div class="games">
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<div class="banner blue">N</div>
+
+<div class="title">NEON DRIFT</div>
+
+<div class="info">
+
+<div class="row">
+<span class="label">Genre</span>
+<span class="value">Racing</span>
+</div>
+
+<div class="row">
+<span class="label">Difficulty</span>
+<span class="value">Medium</span>
+</div>
+
+<div class="row">
+<span class="label">Players</span>
+<span class="value">1–4</span>
+</div>
+
+<p class="desc">
+High-speed anti-gravity racing through neon cityscapes.
+Full motion support.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="banner cyan">T</div>
+
+<div class="title">TERRAFORM</div>
+
+<div class="info">
+
+<div class="row">
+<span class="label">Genre</span>
+<span class="value">Simulation</span>
+</div>
+
+<div class="row">
+<span class="label">Difficulty</span>
+<span class="value">Easy</span>
+</div>
+
+<div class="row">
+<span class="label">Players</span>
+<span class="value">1</span>
+</div>
+
+<p class="desc">
+Build and manage alien ecosystems.
+Relaxed pace with stunning VR environments.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="banner orange">B</div>
+
+<div class="title">BREACH</div>
+
+<div class="info">
+
+<div class="row">
+<span class="label">Genre</span>
+<span class="value">Shooter</span>
+</div>
+
+<div class="row">
+<span class="label">Difficulty</span>
+<span class="value">Extreme</span>
+</div>
+
+<div class="row">
+<span class="label">Players</span>
+<span class="value">1–6</span>
+</div>
+
+<p class="desc">
+Cooperative tactical shooter.
+Clear procedurally generated hostile environments.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="banner gold">E</div>
+
+<div class="title">ECHO ARENA</div>
+
+<div class="info">
+
+<div class="row">
+<span class="label">Genre</span>
+<span class="value">Sports</span>
+</div>
+
+<div class="row">
+<span class="label">Difficulty</span>
+<span class="value">Medium</span>
+</div>
+
+<div class="row">
+<span class="label">Players</span>
+<span class="value">2–8</span>
+</div>
+
+<p class="desc">
+Zero-gravity disc sport.
+Competitive multiplayer with ranked matchmaking.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="banner green">S</div>
+
+<div class="title">SKYLINE</div>
+
+<div class="info">
+
+<div class="row">
+<span class="label">Genre</span>
+<span class="value">Adventure</span>
+</div>
+
+<div class="row">
+<span class="label">Difficulty</span>
+<span class="value">Easy</span>
+</div>
+
+<div class="row">
+<span class="label">Players</span>
+<span class="value">1</span>
+</div>
+
+<p class="desc">
+Explore floating islands and ancient ruins in a serene open world.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
