@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse VR | Accessibility</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#8d8d8d;
+    color:#fff;
+    font-family:"Share Tech Mono", monospace;
+}
+
+
+
+header{
+    background:#000;
+    padding:12px 28px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#47F3FF;
+    font-family:Montserrat,sans-serif;
+    font-size:28px;
+    font-weight:800;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav li{
+    margin-left:12px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#47F3FF;
+    padding:14px 18px;
+    display:block;
+    transition:.2s;
+}
+
+nav a:hover,
+nav a.active{
+    background:#59F1FF;
+    color:#000;
+}
+
+
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:30px auto;
+}
+
+h1{
+    color:#47F3FF;
+    font-family:Montserrat,sans-serif;
+    font-size:52px;
+    margin-bottom:10px;
+}
+
+.line{
+    height:3px;
+    background:#47F3FF;
+    margin-bottom:20px;
+}
+
+.subtitle{
+    color:#ececec;
+    margin-bottom:18px;
+}
+
+
+
+.panel{
+    background:#000;
+    border:2px solid #47F3FF;
+    padding:18px;
+    margin-bottom:18px;
+}
+
+.panel h2{
+    color:#47F3FF;
+    font-family:Montserrat,sans-serif;
+    margin-bottom:18px;
+    font-size:32px;
+}
+
+.panel p{
+    line-height:1.6;
+    margin-bottom:16px;
+}
+
+
+
+.btn{
+    background:#59F1FF;
+    color:#000;
+    border:none;
+    padding:10px 16px;
+    cursor:pointer;
+    font-family:inherit;
+    font-weight:bold;
+    margin-right:6px;
+}
+
+.btn.grey{
+    background:#555;
+    color:#fff;
+}
+
+.current{
+    margin:0 14px;
+    font-weight:bold;
+}
+
+
+
+.key{
+    display:inline-block;
+    background:#000;
+    color:#47F3FF;
+    border:1px solid #47F3FF;
+    padding:4px 8px;
+    margin:3px;
+    font-size:14px;
+}
+
+kbd{
+    font-family:inherit;
+}
+
+
+a{
+    color:#47F3FF;
+}
+
+</style>
+</head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">PULSE VR</div>
+
+<ul>
+<li><a href="index.html">HOME</a></li>
+<li><a class="active" href="games.html">GAMES</a></li>
+<li><a href="booking.html">BOOK</a></li>
+<li><a href="pricing.html">PRICING</a></li>
+<li><a href="accessibility.html">ACCESSIBILITY</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>ACCESSIBILITY</h1>
+
+<div class="line"></div>
+
+<p class="subtitle">
+Adjust how this website looks and behaves to suit your needs.
+</p>
+
+
+#High Contrast
+
+<div class="panel">
+
+<h2>HIGH CONTRAST</h2>
+
+<p>
+Makes text and borders more distinct by switching to pure white on black.
+</p>
+
+<button class="btn">
+HIGH CONTRAST: OFF
+</button>
+
+</div>
+
+<!-- REDUCE MOTION -->
+
+<div class="panel">
+
+<h2>REDUCE MOTION</h2>
+
+<p>
+Stops all animations and transitions on the site (e.g. loading spinners).
+</p>
+
+<button class="btn">
+REDUCE MOTION: OFF
+</button>
+
+</div>
+
+<!-- KEYBOARD -->
+
+<div class="panel">
+
+<h2>KEYBOARD NAVIGATION</h2>
+
+<p>
+This site can be used entirely with a keyboard.
+</p>
+
+<div>
+
+<span class="key"><kbd>Tab</kbd></span>
+Next element
+
+<span class="key"><kbd>Shift+Tab</kbd></span>
+Previous element
+
+<span class="key"><kbd>Enter</kbd></span>
+Activate buttons & links
+
+<br><br>
+
+<span class="key"><kbd>Space</kbd></span>
+Toggle checkboxes & slots
+
+<span class="key"><kbd>Esc</kbd></span>
+Close panels
+
+</div>
+
+</div>
+
+
+<div class="panel">
+
+<h2>REPORT AN ISSUE</h2>
+
+<p>
+If any part of this website is inaccessible to you,
+email <a href="mailto:access@pulsevr.arcade">access@pulsevr.arcade</a>.
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
