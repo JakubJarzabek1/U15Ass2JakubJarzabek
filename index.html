@@ -1,1 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse VR Arcade</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#8d8d8d;
+    color:#fff;
+    font-family:"Share Tech Mono", monospace;
+}
+
+
+header{
+    background:#000;
+    padding:14px 28px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#3ef2ff;
+    font-size:30px;
+    font-weight:bold;
+    font-family:Montserrat,sans-serif;
+}
+
+.logo span{
+    color:white;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:18px;
+}
+
+nav a{
+    color:#3ef2ff;
+    text-decoration:none;
+    padding:12px 18px;
+    transition:.3s;
+}
+
+nav a.active,
+nav a:hover{
+    background:#54f5ff;
+    color:#000;
+}
+
+
+.container{
+    width:90%;
+    max-width:1250px;
+    margin:35px auto;
+}
+
+h1{
+    color:#47ecff;
+    font-family:Montserrat,sans-serif;
+    font-size:52px;
+    margin-bottom:18px;
+}
+
+.line{
+    height:3px;
+    background:#47ecff;
+    margin-bottom:30px;
+}
+
+.location{
+    margin-bottom:35px;
+    color:#ececec;
+}
+
+
+.hero{
+    background:#000;
+    border:2px solid #47ecff;
+    padding:40px;
+}
+
+.hero h2{
+    color:#47ecff;
+    font-size:48px;
+    font-family:Montserrat,sans-serif;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:23px;
+    line-height:1.7;
+    max-width:1000px;
+    margin-bottom:30px;
+}
+
+button{
+    background:#54f5ff;
+    color:#000;
+    border:none;
+    padding:16px 28px;
+    font-size:18px;
+    font-family:inherit;
+    cursor:pointer;
+}
+
+
+.stats{
+    margin-top:28px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.stat{
+    background:#000;
+    border:2px solid #47ecff;
+    padding:18px;
+}
+
+.stat h3{
+    color:#47ecff;
+    font-size:52px;
+    margin-bottom:10px;
+}
+
+.stat p{
+    font-size:18px;
+}
+
+
+.cards{
+    margin-top:28px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.card{
+    background:#000;
+    border:2px solid #47ecff;
+    padding:22px;
+}
+
+.card h4{
+    color:#47ecff;
+    font-size:28px;
+    margin-bottom:12px;
+}
+
+.card p{
+    font-size:18px;
+}
+
+
+footer{
+    background:#000;
+    margin-top:50px;
+    padding:28px;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+footer a{
+    color:#47ecff;
+    text-decoration:none;
+}
+
+small{
+    display:block;
+    margin-top:18px;
+}
+
+@media(max-width:900px){
+
+.stats{
+grid-template-columns:1fr;
+}
+
+.cards{
+grid-template-columns:1fr 1fr;
+}
+
+.hero h2{
+font-size:34px;
+}
+
+h1{
+font-size:40px;
+}
+
+}
+
+@media(max-width:600px){
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+PULSE <span>VR</span>
+</div>
+
+<ul>
+<li><a class="active" href="index.html">HOME</a></li>
+<li><a href="games.html">GAMES</a></li>
+<li><a href="booking.html">BOOK</a></li>
+<li><a href="pricing.html">PRICING</a></li>
+<li><a href="accessibility.html">ACCESSIBILITY</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<h1>PULSE VR ARCADE</h1>
+
+<div class="line"></div>
+
+<p class="location">
+742 Neon District, Level 3 — Open daily 10:00 to 22:00
+</p>
+
+<section class="hero">
+
+<h2>STEP INTO WORLDS THAT DON'T EXIST YET.</h2>
+
+<p>
+12 high-spec VR bays. 5 immersive titles.
+We built this arcade because we believe virtual reality
+shouldn't be a solo experience — it should be a shared adventure.
+</p>
+
+<button>BOOK A SESSION →</button>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h3>12</h3>
+<p>VR Bays — High-spec stations</p>
+</div>
+
+<div class="stat">
+<h3>5</h3>
+<p>Game Titles — Genres for everyone</p>
+</div>
+
+<div class="stat">
+<h3>10–22</h3>
+<p>Opening Hours — Monday to Sunday</p>
+</div>
+
+</section>
+
+<section class="cards">
+
+<div class="card">
+<h4>Game Library</h4>
+<p>Browse 5 titles</p>
+</div>
+
+<div class="card">
+<h4>Book a Session</h4>
+<p>Reserve your bay</p>
+</div>
+
+<div class="card">
+<h4>Pricing</h4>
+<p>Rates & memberships</p>
+</div>
+
+<div class="card">
+<h4>Accessibility</h4>
+<p>Everyone plays</p>
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+<div class="footer-content">
+
+<div>
+<strong>Pulse VR Arcade</strong><br><br>
+742 Neon District, Level 3 • Open Daily 10:00–22:00
+<small>© 2024 Pulse VR — A student project.</small>
+</div>
+
+<div>
+<a href="#">Accessibility</a> •
+<a href="#">Contact</a>
+</div>
+
+</div>
+
+</footer>
+
+</body>
+</html>
